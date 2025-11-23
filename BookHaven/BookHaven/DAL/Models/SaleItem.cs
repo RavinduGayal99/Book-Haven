@@ -1,0 +1,3 @@
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+namespace BookHaven.DAL.Models { public class SaleItem { [Key] public int SaleItemID { get; set; } public int Quantity { get; set; } public decimal PriceAtTimeOfSale { get; set; } public int SaleID { get; set; } public int BookID { get; set; } public virtual Sale Sale { get; set; } public virtual Book Book { get; set; } [NotMapped] public decimal Total => Quantity * PriceAtTimeOfSale; } }

@@ -1,0 +1,2 @@
+using System.ComponentModel.DataAnnotations;
+namespace BookHaven.DAL.Models { public class Discount { [Key] public int DiscountID { get; set; } public string DiscountName { get; set; } public decimal Percentage { get; set; } public bool IsActive { get; set; } } }
